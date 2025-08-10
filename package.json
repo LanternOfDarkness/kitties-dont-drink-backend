@@ -1,6 +1,6 @@
 {
   "name": "kitties-dont-drink-backend",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Kitties Don’t Drink – Backend Node.js REST API для трекінгу вживання алкоголю. Підтримує реєстрацію та авторизацію користувачів через JWT, збереження даних про кожен день у календарі (не пив, пив вдень, пив вночі), а також подальший перегляд та аналіз статистики.",
   "main": "index.js",
   "type": "module",
